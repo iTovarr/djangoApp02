@@ -1,0 +1,7 @@
+<h2>Cálculo de Volumen de Cilindro</h2>
+<form action="{% url 'encuesta:resultado_cil' %}" method="post">
+    {% csrf_token %}
+    Altura (m): <input type="number" step="0.01" name="altura"><br>
+    Diámetro (m): <input type="number" step="0.01" name="diametro"><br>
+    <input type="submit" value="Calcular Volumen">
+</form>
